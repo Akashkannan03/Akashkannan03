@@ -1,39 +1,35 @@
-# Hi, I'm Akash Marimuthu Kannan 👋 ( He/Him )
+# Hi, I'm Akash Marimuthu Kannan 👋 (He/Him)
 
-## **About Me**  
-🎓 **Master's in Engineering Management** graduate from **CSU Northridge**, with a passion for leveraging data to drive impactful business decisions.  
+**GTM Engineer at Trust3 AI (Privacera)** · Fremont, CA
 
-💼 Experienced in **Data Analysis**, **Machine Learning**, **Risk Analytics** and **Data Engineering**, with a proven track record of developing scalable ETL pipelines,credit risk models and predictive analytics solutions. 
+I build the systems behind go-to-market teams: AI agents, workflow automation, and revenue data that sales, marketing, and leadership can trust.
 
-🔭 **Currently Working On**: Building real-time data pipelines, customer segmentation models, and advanced risk and credit scoring models to strengthen my expertise in data analysis and engineering.
+## What I do now
 
-🌱 **Currently Learning**: Advanced data engineering tools like **Apache Kafka**, cloud platforms such as **AWS**, and optimization techniques for financial forecasting and risk mitigation.  
+- 🤖 **AI agents for sales:** built a Salesforce workflow that turns Zoom and Chorus meeting notes into structured opportunity updates
+- ⚙️ **Automation:** built 20+ n8n workflows across Salesforce, HubSpot, ZoomInfo, 6sense, and BI tools for lead routing, enrichment, CRM updates, and reporting
+- 🗂️ **Revenue data:** developed a central data layer joining account, engagement, intent, enrichment, and pipeline data
+- 📊 **GTM analytics:** create dashboards for MQL-to-SQL conversion, pipeline health, forecasting, and campaign performance
 
-🌟 **Looking for**: Full-time roles as an **Analyst** / **Associate**, where I can apply my skills to solve real-world business and risk management challenges through data-driven decision-making. 
+## Tools I work with
 
-⚡ **Fun Fact**: Lifting weights and boxing are my dopamine boosters — nothing clears my mind like a good sweat session! 🥊💪 
+| Area | Tools |
+| --- | --- |
+| CRM | Salesforce, HubSpot |
+| Automation and AI | n8n, Clay, AI agents, API integrations, Cursor, Lovable |
+| Sales intelligence | Gong, 6sense, ZoomInfo, Crossbeam |
+| Analytics | SQL, Looker, Tableau, Power BI, Excel, Google Sheets |
+| Marketing | Google Ads, LinkedIn Ads, GA4 |
 
----
+## Background
 
-## **Technical Skills**  
-- **Programming Languages**: Python, R, SQL  
-- **Data Analysis**: Pandas, NumPy, Matplotlib, Seaborn, Tableau, Power BI, SAP Business Objects  
-- **Machine Learning**: Regression, Clustering, TensorFlow, Scikit-learn, NLP, Time Series Forecasting, Risk Modeling
-- **Big Data & Cloud**: Apache Spark, Hadoop, AWS (SageMaker, Redshift, Lambda)  
-- **ETL & Tools**: Apache Kafka, Airflow, Alteryx Designer  
+- 💼 4+ years in GTM and revenue operations: Trust3 AI / Privacera, Simplilearn, Byju's
+- 🎓 M.S. in Engineering Management, California State University, Northridge
+- 📜 HubSpot Revenue Operations and Salesforce CRM Administration certifications
+- 🧪 The Python notebooks on this profile are earlier data science projects
 
----
+⚡ **Off the clock:** lifting weights and boxing
 
-## **Current Interests**  
-🌱  Expanding expertise in real-time data engineering and advanced machine learning applications for business and finance.
+## Get in touch
 
-🤝 Open to collaborating on data-driven projects in analytics, machine learning and ETL pipeline development.  
-
----
-
-## **Contact Me**  
-📫 **Email**: [kannanakash896@gmail.com](mailto:kannanakash896@gmail.com)  
-💼 **LinkedIn**: [Akash Marimuthu Kannan](https://www.linkedin.com/in/akashmarimuthukannan)  
-💻 **GitHub**: [Akashkannan03](https://github.com/Akashkannan03)  
-
----
+📫 [kannanakash896@gmail.com](mailto:kannanakash896@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/akashmarimuthukannan)
